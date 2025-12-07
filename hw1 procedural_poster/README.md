@@ -1,0 +1,4 @@
+This is a program that generates an advertising poster for "The Bar".
+The background consists of blurred randomly generated circles. You can adjust the size and color in drawColorBlobs().
+Then it generates some bar related objects upon the background. There is a drawObjectOutlines() function to organize all the objects, and randomize the drawing process. You can adjust the general size, stroke and number of objects here. The type of objects include martini cups drawMartiniGlass(), citrus slice drawCitrusSlice(), mint leaves drawMintLeaf, shakers drawShaker() and ice cubes drawIceCube(). The objects are then being blurred.
+Finally in addPosterText() it generates the information of this bar. You can adjust the context, size and position in this function. We use the function drawStrokedText() to generate stoked text so that it stands out from the background.

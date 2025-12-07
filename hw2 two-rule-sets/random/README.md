@@ -1,0 +1,2 @@
+This file produces a grid-based abstract composition. It features a dynamic arrangement of eyes-like elements within a structured tile system. Each tile contains two symmetric curved lines that intersect with a central circle.
+The composition uses a muted color palette with grays, deep reds, and dark greens. You can adjust the palette to gain different styles and effects. Every time the program runs, it generates a new random configuration of curves and colors. The animation updates at a slow pace, and you can click the mouse to pause and resume the animation.
