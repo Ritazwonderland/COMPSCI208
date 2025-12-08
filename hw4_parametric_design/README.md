@@ -1,0 +1,5 @@
+This is a dynamic Processing sketch featuring three concentric circles with organic ripple movements and varying shades. The visualization consists of three layered concentric circles progressing from outer to inner rings. The outer circle displays semi-transparent white with the fastest ripples, the middle circle shows medium opacity with moderate speed waves, and the inner circle appears as solid white with the slowest, most gentle ripples.
+
+This implementation use segments of a series of curves to create smooth closed curves and generates random wave patterns through Perlin noise algorithms. The real-time animation provides continuous motion with fully customizable parameters.
+
+Key parameters available for customization include amplitude values (amplitude1, amplitude2, amplitude3) to control wave intensity, speed variables (speed1, speed2, speed3) to adjust animation pace, baseRadius parameters to resize the circles, and opacity values (80, 120, 255) to modify transparency effects.
